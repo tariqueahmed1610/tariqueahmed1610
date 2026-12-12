@@ -7,7 +7,6 @@
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tarique-ahmed-46726b268)
 [![Email Me](https://img.shields.io/badge/EMAIL_ME-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tariqueahmed1610@gmail.com)
 [![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tariqueahmed1610)
-[![Live AQI App](https://img.shields.io/badge/LIVE_DEMO-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://aqi-predictor-tarique.streamlit.app)
 
 Karachi, Pakistan
 
@@ -21,7 +20,7 @@ Karachi, Pakistan
   <tr>
     <td width="50%" align="center">
       <b>Production MLOps & Forecasting</b><br/>
-      Automated multi-city AQI Predictor powered by Hopsworks Feature Store, GitHub Actions CI/CD, XGBoost, and Streamlit Cloud
+      Automated multi-city AQI forecasting pipeline powered by Hopsworks Feature Store, GitHub Actions CI/CD, and XGBoost
     </td>
     <td width="50%" align="center">
       <b>Computational Research</b><br/>
@@ -57,4 +56,55 @@ Karachi, Pakistan
 ![PyTorch](https://img.shields.io/badge/PYTORCH-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TENSORFLOW-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![Scikit-Learn](https://img.shields.io/badge/SCIKIT--LEARN-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![XGBoost](
+![XGBoost](https://img.shields.io/badge/XGBOOST-1565C0?style=for-the-badge&logo=xgboost&logoColor=white)
+![Pandas](https://img.shields.io/badge/PANDAS-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NUMPY-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Hopsworks](https://img.shields.io/badge/HOPSWORKS-00A86B?style=for-the-badge&logo=databricks&logoColor=white)
+![Streamlit](https://img.shields.io/badge/STREAMLIT-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+
+### Web Development
+![Node.js](https://img.shields.io/badge/NODE.JS-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/EXPRESS.JS-000000?style=for-the-badge&logo=express&logoColor=white)
+![React](https://img.shields.io/badge/REACT-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![MongoDB](https://img.shields.io/badge/MONGODB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+
+### Tools & Platforms
+![Git](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GITHUB_ACTIONS-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_CODE-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Power BI](https://img.shields.io/badge/POWER_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+
+</div>
+
+---
+
+## Focus Areas
+
+```mermaid
+graph LR
+  Root((Tarique Ahmed)) --> ML[Machine Learning & AI]
+  Root --> MLOps[MLOps & Data Science]
+  Root --> BE[Backend Engineering]
+  Root --> Res[Research]
+
+  ML --> PINN[Physics Informed NNs]
+  ML --> DL[Deep Learning]
+  ML --> MedAI[Medical AI]
+
+  MLOps --> FS[Feature Stores]
+  MLOps --> CICD[CI/CD Pipelines]
+  MLOps --> TS[Time-Series Forecasting]
+
+  BE --> API[REST APIs]
+  BE --> Auth[JWT Authentication]
+  BE --> DB[Database Design]
+
+  Res --> Comp[Computational Modeling]
+  Res --> Epi[Epidemiology SEIR]
+  Res --> Viz[Data Visualization]
+
+  style Root fill:#1d11c2,stroke:#1d11c2,color:#fff
+  style ML fill:#4b1fe0,stroke:#4b1fe0,color:#fff
+  style MLOps fill:#b814b8,stroke:#b814b8,color:#fff
+  style BE fill:#5627e6,stroke:#5627e6,color:#fff
+  style Res fill:#6a0dad,stroke:#6a0dad,color:#fff
